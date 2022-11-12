@@ -21,7 +21,7 @@ If you want to run, click **More info - Run anyway**
 ### Step3: Change language
 ![화면 캡처 2022-11-13 071949](https://user-images.githubusercontent.com/59816859/201496751-46ad114a-bf99-44e9-b6f7-31d331c44743.png)  
 The application includes DOS window and UI window. DOS window is for calculation and UI window is for submitting setting.  
-Click Eng to change language to English. Currently KR, EN is supportted.
+Click Eng to change language to English. Currently KR, EN is supported.
 
 ### Step4: Fill the form
 ![화면 캡처 2022-11-13 072653](https://user-images.githubusercontent.com/59816859/201496959-b77d9736-6784-4571-a648-fb3f0b994249.png)  
