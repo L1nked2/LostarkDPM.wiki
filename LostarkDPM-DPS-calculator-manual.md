@@ -15,7 +15,7 @@ Download LostarkDPM.exe from assets of latest post.
 
 ### Step2: Grant application to run
 ![67589868-d2112600-f759-11e9-92f1-aa86b77c6597](https://user-images.githubusercontent.com/59816859/201496495-bfd173e5-deca-4d93-94c7-4abe9f95b882.png)  
-This message occurs when you trying to run the executables downloaded.  
+This message may occurs when you trying to run the executables downloaded.  
 If you want to run, click **More info - Run anyway**
 
 ### Step3: Change language
