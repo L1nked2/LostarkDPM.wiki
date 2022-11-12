@@ -33,7 +33,7 @@ Legendary avatar and lv10 jewels are applied as default.
 * Stats are combat stats. Input stat sum of **accessories only** (not the stats on your character info). Neckless(500/500), earrings(300/300), rings(200/200), bracelet(100/100) so total 2200pt. Actual stat that are submitted to calculator follows formula below.
 > Actual stat = (50 + input stat) * 1.1 (pet buff 10% , only for highest stat)  
 > 
-If stat are competing, priority is specialization - crit - swiftness.
+The constant 50 stands for default stats from expedition bonus. If stat are competing, priority is specialization > crit > swiftness.
 * Engravings includes engravings and some options such as card, synergies, yearning set effect from supporter. Be careful to choose correct class engravings, or error may occurred.
 
 ### Step5: Run simulation
