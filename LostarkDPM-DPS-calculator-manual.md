@@ -4,7 +4,7 @@ Compatible with Windows.
 Provides calculation for custom Relic Set, Combat Stats and Engravings.
 
 ## Notes
-1. To avoid virus/malware issues, please download executables only from given link below. WE WILL NOT BE LIABLE FOR ANY LOSS OR DAMAGE.
+1. To avoid virus/malware issues, please download executables only from given link below. THIS APPLICATION WILL NOT BE LIABLE FOR ANY LOSS OR DAMAGE.
 2. For specific classes that cooldown reduction affects skill policy, calculation result can be wrong. Expected class types are Surge, Shock Training, Igniter, Deathblow. We recommend to calculate under low swiftness(<=600) for these classes.
 
 ## How to use
