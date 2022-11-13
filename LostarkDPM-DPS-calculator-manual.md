@@ -1,7 +1,7 @@
 # Stand-alone Application for DPS calculator of LostarkDPM
 
 Compatible with Windows.  
-Provides calculation for custom Relic Set, Combat Stats and Engravings.
+Provides calculation for custom Relic Set, Combat Stats and Engravings.  
 Report any issues or typos on LostarkDPM discord channel  
 https://discord.gg/jr6YGMauKq  
 
