@@ -34,7 +34,7 @@ Legendary avatar and lv10 jewels are applied as default.
 > Actual stat = (50 + input stat) * 1.1 (pet buff 10% , only for highest stat)  
 > 
 The constant 50 stands for default stats from expedition bonus. If stats are competing, pet buff priority is specialization > crit > swiftness.
-* Engravings includes engravings and some options such as Hell(additional damage is 0), card, synergies, yearning set effect from supporter. Be careful to choose correct class engravings, or error may occurred.
+* Engravings includes engravings and some options such as Hell(Inferno in NA?, additional damage is 0), card, synergies, yearning set effect from supporter. Be careful to choose correct class engravings, or error may occurred.
 
 ### Step5: Run simulation
 Click OK if you're done. The UI window disappears and simulation starts to calculate DPS on DOS window. It may take a while.
