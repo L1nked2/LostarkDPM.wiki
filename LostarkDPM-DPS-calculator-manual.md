@@ -44,7 +44,7 @@ Click OK if you're done. The UI window disappears and simulation starts to calcu
 
 ### Step6: Check result
 ![화면 캡처 2022-11-13 075306](https://user-images.githubusercontent.com/59816859/201497690-d78c3eda-98ec-4353-b7ec-1102f86624bd.png)  
-When finished, DOS window show some statistics such as total damage and delay for each skill but skill names are currently KR only(translation is in progress)  
+When finished, DOS window show some statistics such as total damage and delay for each skill but skill names are currently KR only(translation is on progress)  
 ![화면 캡처 2022-11-13 075619](https://user-images.githubusercontent.com/59816859/201497755-90287c86-b915-412f-9cb7-2e9af599593b.png)  
 You can check DPS (for infinite time) and instantaneous DPS for 6, 8, 10s. Awakening skill is not included in 6s and 8s DPS.  
 
