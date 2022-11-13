@@ -29,7 +29,7 @@ Choose the target class and other fields will be enabled.
 Skill Settings and policy is pre-defined for selected class.  
 Legendary avatar and lv10 jewels are applied as default.
 * Artifact is Relic Set. Set upgrades are written as lv1~lv3.
-* Upgrades is Honing Level(Abrelshud Item). Due to expedition bonuses, the calculator's result is not exact value. We recommend to fix lv25 and compare with other results.
+* Upgrades is Honing Level(Brelshaza Item). Due to expedition bonuses, the calculator's result is not exact value. We recommend to fix lv25 and compare with other results.
 * Stats are combat stats. Input stat sum of **accessories only** (not the stats on your character info). Neckless(500/500), earrings(300/300), rings(200/200), bracelet(100/100) so total 2200pt. Actual stat that are submitted to calculator follows formula below.
 > Actual stat = (50 + input stat) * 1.1 (pet buff 10% , only for highest stat)  
 > 
